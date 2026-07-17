@@ -249,7 +249,7 @@ All architecture docs are inside the `/docs` folder:
 
 ## Author
 
-**Prajesh Singh Meena**
+**Akarshi Srivastava**
 
 - GitHub: https://github.com/prajeshmeena69
 - LinkedIn: https://www.linkedin.com/in/prajesh-singh-meena-607437327
